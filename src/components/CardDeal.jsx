@@ -2,7 +2,7 @@ import React from 'react';
 
 const CardDeal = () => {
     return (
-        <div>
+        <div className='w-full, flex py-6'>
             
         </div>
     );

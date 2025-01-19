@@ -2,7 +2,7 @@ import React from 'react';
 
 const Business = () => {
     return (
-        <div>
+        <div className='w-full, flex py-6'>
             
         </div>
     );
